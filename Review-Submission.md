@@ -7,3 +7,5 @@ The sample page is shown below.<br>
 ![Book page with review](https://user-images.githubusercontent.com/55696935/79999880-164b6c00-84da-11ea-856f-c3086957adad.png)
 ## Functional Requirements
 ## Technical Requirements
+### Languages
+Python, SQL,
