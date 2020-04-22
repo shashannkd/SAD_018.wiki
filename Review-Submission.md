@@ -6,11 +6,13 @@ When the user is in the book page he will see the book details on the top. The r
 The sample page is shown below.<br>
 ![Book page with review](https://user-images.githubusercontent.com/55696935/79999880-164b6c00-84da-11ea-856f-c3086957adad.png)
 # Functional Requirements
+After successful login user will be able to search for the image. From the result after clicking the book, it will be redirected to the book page. In this page user will be able to rate and review the book. He cannot give review multiple times.
 ## Technical Requirements
 ### Software requirements
 * Flask
 * PostgreSQL
 ### Languages
+* Python
 * HTML
 * CSS
 * Bootstrap
